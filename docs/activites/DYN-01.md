@@ -1,17 +1,17 @@
 ---
-title: Analyser un problème, définir une loi de mouvement 
+title: "Analyser un problème, définir une loi de mouvement"
 tags:
   - DYN-01
 ---
-[comment]: <> (Généré automatiquement par make_all_activites.py, creation_fichiers_activites)
+[comment]: <> (Généré automatiquement par gestion-cours)
 
-##Analyser un problème, définir une loi de mouvement 
-| Activités | Sujet | Corrigé | Sources  | 
-| :-------------- | :---: | :-----: | :------: | 
-| 01_T | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_01_T_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_01_T_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/) |  
-| 02_R | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_02_R_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_02_R_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/) |  
-| 14_Sympact | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_14_Sympact_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_14_Sympact_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/) |  
-| 61_Hemostase | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_61_Hemostase_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_61_Hemostase_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/) |  
-| 61_Hemostase_02 | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_61_Hemostase_02_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_61_Hemostase_02_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/02) |  
-| 63_BancHydraulique | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_63_BancHydraulique_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_63_BancHydraulique_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/lique) |  
+## Analyser un problème, définir une loi de mouvement
 
+| Activité | Sujet | Corrigé | Sources |
+| :-- | :-: | :-: | :-: |
+| Mouvement T (01) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_01_T_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-01/01_T) |
+| Mouvement R (02) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_02_R_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-01/02_R) |
+| Barrière Sympact (14) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_14_Sympact_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-01/14_Sympact) |
+| Automate d’exploration de l’hémostase (61) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_61_Hemostase_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-01/61_Hemostase) |
+| Automate d’exploration de l’hémostase (61) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_61_Hemostase_02_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-01/61_Hemostase_02) |
+| Banc d'épreuve hydraulique (63) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-01_63_BancHydraulique_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-01/63_BancHydraulique) |

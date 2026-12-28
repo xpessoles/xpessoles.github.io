@@ -1,14 +1,14 @@
 ---
-title: Évaluer la précision en utilisant la classe de la BO 
+title: "Évaluer la précision en utilisant la classe de la BO"
 tags:
   - PERF-06
 ---
-[comment]: <> (Généré automatiquement par make_all_activites.py, creation_fichiers_activites)
+[comment]: <> (Généré automatiquement par gestion-cours)
 
-##Évaluer la précision en utilisant la classe de la BO 
-| Activités | Sujet | Corrigé | Sources  | 
-| :-------------- | :---: | :-----: | :------: | 
-| 63_BancHydraulique | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_63_BancHydraulique_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_63_BancHydraulique_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/3_BancHydraulique) |  
-| 64_EPAS | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_64_EPAS_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_64_EPAS_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/4_EPAS) |  
-| 73_Bassin | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_73_Bassin_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_73_Bassin_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/3_Bassin) |  
+## Évaluer la précision en utilisant la classe de la BO
 
+| Activité | Sujet | Corrigé | Sources |
+| :-- | :-: | :-: | :-: |
+| Banc hydraulique (63) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_63_BancHydraulique_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_63_BancHydraulique_Corrige.pdf) | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PERF/PERF-06-Precision/63_BancHydraulique) |
+| Exercice (64) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_64_EPAS_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_64_EPAS_Corrige.pdf) | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PERF/PERF-06-Precision/64_EPAS) |
+| Exercice (73) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PERF-06_73_Bassin_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PERF/PERF-06-Precision/73_Bassin) |

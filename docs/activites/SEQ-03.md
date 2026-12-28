@@ -1,12 +1,12 @@
 ---
-title: Modélisation par diagramme d'état 
+title: "Modélisation par diagramme d'état"
 tags:
   - SEQ-03
 ---
-[comment]: <> (Généré automatiquement par make_all_activites.py, creation_fichiers_activites)
+[comment]: <> (Généré automatiquement par gestion-cours)
 
-##Modélisation par diagramme d'état 
-| Activités | Sujet | Corrigé | Sources  | 
-| :-------------- | :---: | :-----: | :------: | 
-| 50_BancBalafre | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SEQ-03_50_BancBalafre_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SEQ-03_50_BancBalafre_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/e) |  
+## Modélisation par diagramme d'état
 
+| Activité | Sujet | Corrigé | Sources |
+| :-- | :-: | :-: | :-: |
+| Le banc balafre (50) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SEQ-03_50_BancBalafre_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SEQ/SEQ-03/50_BancBalafre) |

@@ -1,24 +1,28 @@
 ---
-title: Déterminer un torseur cinétique, un torseur dynamique 
+title: "Déterminer un torseur cinétique, un torseur dynamique"
 tags:
   - DYN-04
 ---
-[comment]: <> (Généré automatiquement par make_all_activites.py, creation_fichiers_activites)
+[comment]: <> (Généré automatiquement par gestion-cours)
 
-##Déterminer un torseur cinétique, un torseur dynamique 
-| Activités | Sujet | Corrigé | Sources  | 
-| :-------------- | :---: | :-----: | :------: | 
-| 01_T | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_01_T_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_01_T_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/01_T) |  
-| 01_T_02 | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_01_T_02_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_01_T_02_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/01_T_02) |  
-| 02_R | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_02_R_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_02_R_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/02_R) |  
-| 03_TT | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_03_TT_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_03_TT_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/03_TT) |  
-| 04_RR | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_04_RR_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_04_RR_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/04_RR) |  
-| 05_RT | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_05_RT_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_05_RT_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/05_RT) |  
-| 06_TR | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_06_TR_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_06_TR_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/06_TR) |  
-| 07_RR3D | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_07_RR3D_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_07_RR3D_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/07_RR3D) |  
-| 08_RR3D | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_08_RR3D_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_08_RR3D_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/08_RR3D) |  
-| 09_RT_RSG | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_09_RT_RSG_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_09_RT_RSG_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/09_RT_RSG) |  
-| 46_RR_RSG | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_46_RR_RSG_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_46_RR_RSG_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/46_RR_RSG) |  
-| 50_BancBalafre | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_50_BancBalafre_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_50_BancBalafre_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/50_BancBalafre) |  
-| 64_EPAS | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_64_EPAS_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_64_EPAS_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/que/64_EPAS) |  
+## Déterminer un torseur cinétique, un torseur dynamique
 
+| Activité | Sujet | Corrigé | Sources |
+| :-- | :-: | :-: | :-: |
+| Mouvement T (01) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_01_T_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/01_T) |
+| Mouvement T (01) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_01_T_02_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/01_T_02) |
+| Mouvement R (02) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_02_R_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/02_R) |
+| Mouvement TT (03) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_03_TT_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/03_TT) |
+| Mouvement RR (04) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_04_RR_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/04_RR) |
+| Mouvement RT (05) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_05_RT_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/05_RT) |
+| Mouvement RT (05) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/05_RT_02) |
+| Mouvement TR (06) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_06_TR_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_06_TR_Corrige.pdf) | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/06_TR) |
+| Mouvement RR 3D (07) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_07_RR3D_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_07_RR3D_Corrige.pdf) | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/07_RR3D) |
+| Mouvement RR 3D (07) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/07_RR3D_02) |
+| Mouvement RR 3D (08) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_08_RR3D_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/08_RR3D) |
+| Mouvement RT -- RSG (09) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_09_RT_RSG_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_09_RT_RSG_Corrige.pdf) | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/09_RT_RSG) |
+| Mouvement RTR (1025) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/1025_RTR) |
+| Mouvement RR -- RSG (46) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_46_RR_RSG_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/46_RR_RSG) |
+| Banc Balafre (50) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_50_BancBalafre_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/50_BancBalafre) |
+| EPAS (64) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-04_64_EPAS_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/64_EPAS) |
+| Cours de cinétique (Cours) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-04-TorseurDynamique/Cours) |

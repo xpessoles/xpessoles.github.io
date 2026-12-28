@@ -1,12 +1,12 @@
 ---
-title: Régler un correcteur P graphiquement ou analytiquement 
+title: "Régler un correcteur P graphiquement ou analytiquement"
 tags:
   - COR-02
 ---
-[comment]: <> (Généré automatiquement par make_all_activites.py, creation_fichiers_activites)
+[comment]: <> (Généré automatiquement par gestion-cours)
 
-##Régler un correcteur P graphiquement ou analytiquement 
-| Activités | Sujet | Corrigé | Sources  | 
-| :-------------- | :---: | :-----: | :------: | 
-| 65_Eclipse | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/COR-02_65_Eclipse_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/COR-02_65_Eclipse_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/) |  
+## Régler un correcteur P graphiquement ou analytiquement
 
+| Activité | Sujet | Corrigé | Sources |
+| :-- | :-: | :-: | :-: |
+| Système éclipse (65) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/COR-02_65_Eclipse_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/COR/COR-02-P/65_Eclipse) |

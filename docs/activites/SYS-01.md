@@ -1,19 +1,22 @@
 ---
-title: Réaliser une analyse structurelle, flux, effort 
+title: "Réaliser une analyse structurelle, flux, effort"
 tags:
   - SYS-01
 ---
-[comment]: <> (Généré automatiquement par make_all_activites.py, creation_fichiers_activites)
+[comment]: <> (Généré automatiquement par gestion-cours)
 
-##Réaliser une analyse structurelle, flux, effort 
-| Activités | Sujet | Corrigé | Sources  | 
-| :-------------- | :---: | :-----: | :------: | 
-| 58_Oz440 | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_58_Oz440_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_58_Oz440_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/Fonctionnelle/58_Oz440) |  
-| 59_Levage | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_59_Levage_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_59_Levage_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/Fonctionnelle/59_Levage) |  
-| 60_Escalier | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_60_Escalier_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_60_Escalier_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/Fonctionnelle/60_Escalier) |  
-| 1100_Pneumatique | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_1100_Pneumatique_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_1100_Pneumatique_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/Puissance/1100_Pneumatique) |  
-| 80_Clever | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_80_Clever_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_80_Clever_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/Puissance/80_Clever) |  
-| 88_Suspension | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_88_Suspension_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_88_Suspension_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/Puissance/88_Suspension) |  
-| 89_Bouee | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_89_Bouee_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_89_Bouee_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/Puissance/89_Bouee) |  
-| 90_Pilote | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_90_Pilote_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_90_Pilote_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/Puissance/90_Pilote) |  
+## Réaliser une analyse structurelle, flux, effort
 
+| Activité | Sujet | Corrigé | Sources |
+| :-- | :-: | :-: | :-: |
+| Robot de maraîchage Oz 440 (58) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_58_Oz440_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_58_Oz440_Corrige.pdf) | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01-ChaineFonctionnelle/58_Oz440) |
+| Système de levage à multiples colonnes (59) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_59_Levage_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01-ChaineFonctionnelle/59_Levage) |
+| Escalier mécanique (60) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_60_Escalier_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01-ChaineFonctionnelle/60_Escalier) |
+| Vérin double effets (1100) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_1100_Pneumatique_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01-ChainePuissance/1100_Pneumatique) |
+| Véhicule à trois roues Clever (80) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_80_Clever_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01-ChainePuissance/80_Clever) |
+| Suspension pneumatique de véhicule de transport routier (88) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_88_Suspension_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01-ChainePuissance/88_Suspension) |
+| Suspension pneumatique de véhicule de transport routier (89) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_89_Bouee_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01-ChainePuissance/89_Bouee) |
+| Pilote hydraulique de voilier (90) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/SYS-01_90_Pilote_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01-ChainePuissance/90_Pilote) |
+| Capteurs (507) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01_ChaineInfo/507_Divers) |
+| Le banc balafre (50) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01_ChaineInfo/50_BancBalafre) |
+| Codeur incrémental (538) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/SYS/SYS-01/SYS-01_ChaineInfo/538_Codeur) |

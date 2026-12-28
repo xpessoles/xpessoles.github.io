@@ -1,20 +1,21 @@
 ---
-title: Modéliser un solide et déterminer ses caractéristiques inertielles 
+title: "Modéliser un solide et déterminer ses caractéristiques inertielles"
 tags:
   - DYN-03
 ---
-[comment]: <> (Généré automatiquement par make_all_activites.py, creation_fichiers_activites)
+[comment]: <> (Généré automatiquement par gestion-cours)
 
-##Modéliser un solide et déterminer ses caractéristiques inertielles 
-| Activités | Sujet | Corrigé | Sources  | 
-| :-------------- | :---: | :-----: | :------: | 
-| 40_Parallelepipede | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_40_Parallelepipede_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_40_Parallelepipede_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/rallelepipede) |  
-| 41_Parallelepipede | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_41_Parallelepipede_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_41_Parallelepipede_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/rallelepipede) |  
-| 42_Cylindre | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_42_Cylindre_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_42_Cylindre_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/lindre) |  
-| 43_Cylindre | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_43_Cylindre_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_43_Cylindre_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/lindre) |  
-| 44_Disque | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_44_Disque_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_44_Disque_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/sque) |  
-| 45_Disque | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_45_Disque_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_45_Disque_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/sque) |  
-| 50_BancBalafre | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_50_BancBalafre_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_50_BancBalafre_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/ncBalafre) |  
-| 64_EPAS | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_64_EPAS_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_64_EPAS_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/AS) |  
-| 65_Eclipse | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_65_Eclipse_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_65_Eclipse_Corrige.pdf) |[:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/lipse) |  
+## Modéliser un solide et déterminer ses caractéristiques inertielles
 
+| Activité | Sujet | Corrigé | Sources |
+| :-- | :-: | :-: | :-: |
+| Pale hélicoptère (1026) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/1026_Pale) |
+| Parallélépipède (40) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_40_Parallelepipede_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_40_Parallelepipede_Corrige.pdf) | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/40_Parallelepipede) |
+| Parallélépipède percé (41) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_41_Parallelepipede_Sujet.pdf) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_41_Parallelepipede_Corrige.pdf) | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/41_Parallelepipede) |
+| Cylindre percé (42) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_42_Cylindre_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/42_Cylindre) |
+| Cylindre percé (43) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_43_Cylindre_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/43_Cylindre) |
+| Disque (44) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_44_Disque_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/44_Disque) |
+| Disque (45) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_45_Disque_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/45_Disque) |
+| Banc Balafre (50) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_50_BancBalafre_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/50_BancBalafre) |
+| EPAS (64) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_64_EPAS_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/64_EPAS) |
+| Banc Balafre (65) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/DYN-03_65_Eclipse_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/DYN/DYN-03-Inertie/65_Eclipse) |

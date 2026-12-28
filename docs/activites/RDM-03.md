@@ -1,11 +1,12 @@
 ---
-title: Dimensionner une pièce en torsion 
+title: "Dimensionner une pièce en torsion"
 tags:
   - RDM-03
 ---
-[comment]: <> (Généré automatiquement par make_all_activites.py, creation_fichiers_activites)
+[comment]: <> (Généré automatiquement par gestion-cours)
 
-##Dimensionner une pièce en torsion 
-| Activités | Sujet | Corrigé | Sources  | 
-| :-------------- | :---: | :-----: | :------: | 
+## Dimensionner une pièce en torsion
 
+| Activité | Sujet | Corrigé | Sources |
+| :-- | :-: | :-: | :-: |
+| Question de cours -- Torsion (539) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/RDM/RDM-03-Torsion/539_Cours_RDM) |

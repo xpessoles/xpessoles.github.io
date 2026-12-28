@@ -1,11 +1,12 @@
 ---
-title: Dimensionner une pièce en flexion 
+title: "Dimensionner une pièce en flexion"
 tags:
   - RDM-04
 ---
-[comment]: <> (Généré automatiquement par make_all_activites.py, creation_fichiers_activites)
+[comment]: <> (Généré automatiquement par gestion-cours)
 
-##Dimensionner une pièce en flexion 
-| Activités | Sujet | Corrigé | Sources  | 
-| :-------------- | :---: | :-----: | :------: | 
+## Dimensionner une pièce en flexion
 
+| Activité | Sujet | Corrigé | Sources |
+| :-- | :-: | :-: | :-: |
+| Question de cours -- Flexion (539) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/RDM/RDM-04-Flexion/539_Cours_RDM) |

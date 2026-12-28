@@ -110,6 +110,7 @@ nav:
     - Contact: Divers/contact.md
 - PSI:
     - PSI/index.md
+    - Documents 2026-2027: PSI/2026_2027.md
     - Documents 2024-2025: PSI/2024_2025.md
     - Documents 2023-2024: PSI/2023_2024.md
     - Modélisation des SLCI: 
@@ -164,6 +165,7 @@ nav:
       #- Introduction RN : PSI/num/num-rn.md
 - MP:
     - MP/index.md
+    - Documents 2026-2027: MP/2026_2027.md
     - Documents 2024-2025: MP/2024_2025.md
 - Oraux :
     - Oraux/index.md
@@ -230,6 +232,7 @@ nav:
     - DYN-04 : activites/DYN-04.md
     - DYN-05 : activites/DYN-05.md
     - DYN-06 : activites/DYN-06.md
+    - TEC-04 : activites/TEC-04.md
     - TEC-05 : activites/TEC-05.md
     - SLCI : activites/SLCI.md
     - SLCI-02 : activites/SLCI-02.md
@@ -243,13 +246,18 @@ nav:
     - COR-03 : activites/COR-03.md
     - COR-04 : activites/COR-04.md
     - SEQ-03 : activites/SEQ-03.md
+    - NUM-03 : activites/NUM-03.md
     - RDM-01 : activites/RDM-01.md
+    - RDM-02 : activites/RDM-02.md
+    - RDM-03 : activites/RDM-03.md
+    - RDM-04 : activites/RDM-04.md
     - RDM-05 : activites/RDM-05.md
     - ELEC-01 : activites/ELEC-01.md
     - ELEC-04 : activites/ELEC-04.md
     - ELEC-05 : activites/ELEC-05.md
     - PPM-01 : activites/PPM-01.md
     - PPM-02 : activites/PPM-02.md
+    - PPM-03 : activites/PPM-03.md
 - PTSI-PT :
   - old-ptsi/index.md
   - Plans: old-ptsi/plans.md
