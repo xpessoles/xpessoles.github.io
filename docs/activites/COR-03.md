@@ -9,7 +9,7 @@ tags:
 
 | Activité | Sujet | Corrigé | Sources |
 | :-- | :-: | :-: | :-: |
-| Exercice EPAS (64) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/COR/COR-03-PI/64_EPAS) |
+| Exercice EPAS (64) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/COR-03_64_EPAS_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/COR/COR-03-PI/64_EPAS) |
 | Système éclipse (65) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/COR-03_65_Eclipse_02_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/COR/COR-03-PI/65_Eclipse_02) |
 | Micromanipulateur (66) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/COR-03_66_Micromanipulateur_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/COR/COR-03-PI/66_Micromanipulateur) |
 | Pompe turbo-moléculaire (67) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/COR-03_67_PompeTurbo_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/COR/COR-03-PI/67_PompeTurbo) |

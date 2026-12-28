@@ -9,12 +9,9 @@ tags:
 
 | Activité | Sujet | Corrigé | Sources |
 | :-- | :-: | :-: | :-: |
-| Roue motrice de chariot élévateur (74) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/74_Chariot) |
-| Roue motrice de chariot élévateur (75) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/75_TrainA380) |
-| Fixation de ski de randonnée (76) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/76_FixationSki) |
-| Fauteuil bateau (85) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/85_FauteuilBateau) |
-| PPM_Colle_01_FauteuilBateau (GPS) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/85_FauteuilBateau) |
-| Roue avant de GC10 -- V8 (86) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/86_Moyeu) |
-| PPM_Colle_02_Moyeu (GPS) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/86_Moyeu) |
-| Nacelle (87) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/87_Nacelle) |
-| PPM_Colle_03_Nacelle (GPS) | — | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/87_Nacelle) |
+| Roue motrice de chariot élévateur (74) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PPM-03_74_Chariot_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/74_Chariot) |
+| Roue motrice de chariot élévateur (75) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PPM-03_75_TrainA380_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/75_TrainA380) |
+| Fixation de ski de randonnée (76) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PPM-03_76_FixationSki_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/76_FixationSki) |
+| Fauteuil bateau (85) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PPM-03_85_FauteuilBateau_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/85_FauteuilBateau) |
+| Roue avant de GC10 -- V8 (86) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PPM-03_86_Moyeu_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/86_Moyeu) |
+| Nacelle (87) | [:fontawesome-solid-file-pdf:](https://xpessoles-cpge.fr/pdf/PPM-03_87_Nacelle_Sujet.pdf) | — | [:material-github:](https://github.com/xpessoles/PSI_ExercicesCompetences/tree/main/PPM/PPM-03/87_Nacelle) |
